@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>智慧家居</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 页面容器 -->
+    <div class="app">
+        <!-- 首页 -->
+        <div class="page active" id="page-home">
+            <div class="header">
+                <h1>智慧家居</h1>
+            </div>
+            <div class="content">
+                <!-- 轮播图 -->
+                <div class="banner">
+                    <div class="banner-slide active">
+                        <div class="banner-img">智能门锁 Pro</div>
+                    </div>
+                    <div class="banner-slide">
+                        <div class="banner-img">全屋灯光控制</div>
+                    </div>
+                    <div class="banner-slide">
+                        <div class="banner-img">智能插座套装</div>
+                    </div>
+                    <div class="banner-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+                
+                <!-- 快捷入口 -->
+                <div class="quick-entry">
+                    <div class="entry-item">
+                        <div class="entry-icon">🏠</div>
+                        <span>智能场景</span>
+                    </div>
+                    <div class="entry-item">
+                        <div class="entry-icon">🔒</div>
+                        <span>安防监控</span>
+                    </div>
+                    <div class="entry-item">
+                        <div class="entry-icon">💡</div>
+                        <span>灯光控制</span>
+                    </div>
+                    <div class="entry-item">
+                        <div class="entry-icon">⚡</div>
+                        <span>能耗管理</span>
+                    </div>
+                </div>
+                
+                <!-- 推荐产品 -->
+                <div class="section">
+                    <div class="section-title">热门推荐</div>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <div class="product-img">🔒</div>
+                            <div class="product-name">智能门锁 X5</div>
+                            <div class="product-price">¥1,299</div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-img">💡</div>
+                            <div class="product-name">智能灯泡套装</div>
+                            <div class="product-price">¥299</div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-img">🔌</div>
+                            <div class="product-name">智能插座 S3</div>
+                            <div class="product-price">¥99</div>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-img">📷</div>
+                            <div class="product-name">智能摄像头</div>
+                            <div class="product-price">¥399</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 智能场景 -->
+                <div class="section">
+                    <div class="section-title">智能场景</div>
+                    <div class="scene-list">
+                        <div class="scene-item">
+                            <div class="scene-icon">🌅</div>
+                            <div class="scene-info">
+                                <div class="scene-name">起床模式</div>
+                                <div class="scene-desc">窗帘自动打开，灯光渐亮</div>
+                            </div>
+                            <div class="scene-switch">
+                                <div class="switch active"></div>
+                            </div>
+                        </div>
+                        <div class="scene-item">
+                            <div class="scene-icon">🌙</div>
+                            <div class="scene-info">
+                                <div class="scene-name">睡眠模式</div>
+                                <div class="scene-desc">关闭所有灯光，启动安防</div>
+                            </div>
+                            <div class="scene-switch">
+                                <div class="switch"></div>
+                            </div>
+                        </div>
+                        <div class="scene-item">
+                            <div class="scene-icon">🏠</div>
+                            <div class="scene-info">
+                                <div class="scene-name">回家模式</div>
+                                <div class="scene-desc">自动开灯，空调开启</div>
+                            </div>
+                            <div class="scene-switch">
+                                <div class="switch"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 产品页 -->
+        <div class="page" id="page-product">
+            <div class="header">
+                <h1>产品中心</h1>
+            </div>
+            <div class="content">
+                <!-- 分类标签 -->
+                <div class="category-tabs">
+                    <div class="cat-tab active">全部</div>
+                    <div class="cat-tab">门锁</div>
+                    <div class="cat-tab">灯光</div>
+                    <div class="cat-tab">插座</div>
+                    <div class="cat-tab">传感器</div>
+                </div>
+                
+                <!-- 产品列表 -->
+                <div class="product-list">
+                    <div class="product-large">
+                        <div class="product-img-large">🔒</div>
+                        <div class="product-info">
+                            <div class="product-title">智能门锁 Pro X5</div>
+                            <div class="product-tags">
+                                <span class="tag">指纹解锁</span>
+                                <span class="tag">人脸识别</span>
+                                <span class="tag">远程开锁</span>
+                            </div>
+                            <div class="product-price-large">¥1,299 <span class="original">¥1,599</span></div>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-large">
+                        <div class="product-img-large">💡</div>
+                        <div class="product-info">
+                            <div class="product-title">智能灯光控制套装</div>
+                            <div class="product-tags">
+                                <span class="tag">1600万色</span>
+                                <span class="tag">语音控制</span>
+                                <span class="tag">定时开关</span>
+                            </div>
+                            <div class="product-price-large">¥599 <span class="original">¥799</span></div>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-large">
+                        <div class="product-img-large">🔌</div>
+                        <div class="product-info">
+                            <div class="product-title">智能插座 PowerSafe S3</div>
+                            <div class="product-tags">
+                                <span class="tag">远程控制</span>
+                                <span class="tag">电量统计</span>
+                                <span class="tag">过载保护</span>
+                            </div>
+                            <div class="product-price-large">¥99 <span class="original">¥129</span></div>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-large">
+                        <div class="product-img-large">📷</div>
+                        <div class="product-info">
+                            <div class="product-title">智能安防摄像头</div>
+                            <div class="product-tags">
+                                <span class="tag">2K画质</span>
+                                <span class="tag">夜视功能</span>
+                                <span class="tag">移动侦测</span>
+                            </div>
+                            <div class="product-price-large">¥399 <span class="original">¥499</span></div>
+                            <button class="btn-buy">立即购买</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 服务页 -->
+        <div class="page" id="page-service">
+            <div class="header">
+                <h1>服务支持</h1>
+            </div>
+            <div class="content">
+                <!-- 服务入口 -->
+                <div class="service-grid">
+                    <div class="service-item">
+                        <div class="service-icon">📞</div>
+                        <div class="service-name">在线客服</div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔧</div>
+                        <div class="service-name">预约安装</div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">📝</div>
+                        <div class="service-name">售后申请</div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">📋</div>
+                        <div class="service-name">服务进度</div>
+                    </div>
+                </div>
+                
+                <!-- 常见问题 -->
+                <div class="section">
+                    <div class="section-title">常见问题</div>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>如何连接智能设备到手机？</span>
+                                <span class="faq-arrow">▼</span>
+                            </div>
+                            <div class="faq-answer">下载智慧家居APP，注册账号后，点击"添加设备"，按照提示操作即可。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>支持哪些语音助手？</span>
+                                <span class="faq-arrow">▼</span>
+                            </div>
+                            <div class="faq-answer">目前支持小爱同学、天猫精灵、百度小度、华为小艺等主流语音助手。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>设备离线怎么办？</span>
+                                <span class="faq-arrow">▼</span>
+                            </div>
+                            <div class="faq-answer">请检查WiFi网络是否正常，尝试重启设备，或长按复位键重新配网。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>质保期是多久？</span>
+                                <span class="faq-arrow">▼</span>
+                            </div>
+                            <div class="faq-answer">所有产品享受2年质保，门锁类产品提供3年质保服务。</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 联系方式 -->
+                <div class="section">
+                    <div class="section-title">联系我们</div>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-info">
+                                <div class="contact-label">客服热线</div>
+                                <div class="contact-value">400-888-8888</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-info">
+                                <div class="contact-label">在线客服</div>
+                                <div class="contact-value">9:00-21:00 在线</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-info">
+                                <div class="contact-label">邮箱</div>
+                                <div class="contact-value">support@smarthome.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 我的页 -->
+        <div class="page" id="page-profile">
+            <div class="header">
+                <h1>个人中心</h1>
+            </div>
+            <div class="content">
+                <!-- 用户信息 -->
+                <div class="user-card">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <div class="user-name">点击登录</div>
+                        <div class="user-level">普通会员</div>
+                    </div>
+                    <div class="user-arrow">›</div>
+                </div>
+                
+                <!-- 订单状态 -->
+                <div class="order-status">
+                    <div class="status-item">
+                        <div class="status-icon">💰</div>
+                        <div class="status-name">待付款</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">📦</div>
+                        <div class="status-name">待发货</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">🚚</div>
+                        <div class="status-name">待收货</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">💬</div>
+                        <div class="status-name">待评价</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">🔧</div>
+                        <div class="status-name">售后</div>
+                    </div>
+                </div>
+                
+                <!-- 功能列表 -->
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-icon">📋</div>
+                        <div class="menu-name">我的订单</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">❤️</div>
+                        <div class="menu-name">我的收藏</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">🏠</div>
+                        <div class="menu-name">我的设备</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">🎫</div>
+                        <div class="menu-name">优惠券</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">📍</div>
+                        <div class="menu-name">地址管理</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                </div>
+                
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-icon">⚙️</div>
+                        <div class="menu-name">设置</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">❓</div>
+                        <div class="menu-name">帮助与反馈</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-icon">⭐</div>
+                        <div class="menu-name">关于我们</div>
+                        <div class="menu-arrow">›</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 底部导航 -->
+        <div class="tab-bar">
+            <div class="tab-item active" data-page="home">
+                <div class="tab-icon">🏠</div>
+                <div class="tab-label">首页</div>
+            </div>
+            <div class="tab-item" data-page="product">
+                <div class="tab-icon">📦</div>
+                <div class="tab-label">产品</div>
+            </div>
+            <div class="tab-item" data-page="service">
+                <div class="tab-icon">🎧</div>
+                <div class="tab-label">服务</div>
+            </div>
+            <div class="tab-item" data-page="profile">
+                <div class="tab-icon">👤</div>
+                <div class="tab-label">我的</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
